@@ -1,0 +1,213 @@
+public final class top/skyeyefast/hongkong/DiscardAnalysis {
+	public fun <init> (ILtop/skyeyefast/hongkong/HandAnalysis;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ltop/skyeyefast/hongkong/HandAnalysis;
+	public final fun copy (ILtop/skyeyefast/hongkong/HandAnalysis;)Ltop/skyeyefast/hongkong/DiscardAnalysis;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/DiscardAnalysis;ILtop/skyeyefast/hongkong/HandAnalysis;ILjava/lang/Object;)Ltop/skyeyefast/hongkong/DiscardAnalysis;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAnalysis ()Ltop/skyeyefast/hongkong/HandAnalysis;
+	public final fun getKind ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/EffectiveTile {
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Ltop/skyeyefast/hongkong/EffectiveTile;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/EffectiveTile;IIILjava/lang/Object;)Ltop/skyeyefast/hongkong/EffectiveTile;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getKind ()I
+	public final fun getRemaining ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/Flower : java/lang/Enum {
+	public static final field AUTUMN Ltop/skyeyefast/hongkong/Flower;
+	public static final field BAMBOO Ltop/skyeyefast/hongkong/Flower;
+	public static final field CHRYSANTHEMUM Ltop/skyeyefast/hongkong/Flower;
+	public static final field ORCHID Ltop/skyeyefast/hongkong/Flower;
+	public static final field PLUM Ltop/skyeyefast/hongkong/Flower;
+	public static final field SPRING Ltop/skyeyefast/hongkong/Flower;
+	public static final field SUMMER Ltop/skyeyefast/hongkong/Flower;
+	public static final field WINTER Ltop/skyeyefast/hongkong/Flower;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getNumber ()I
+	public static fun valueOf (Ljava/lang/String;)Ltop/skyeyefast/hongkong/Flower;
+	public static fun values ()[Ltop/skyeyefast/hongkong/Flower;
+}
+
+public final class top/skyeyefast/hongkong/Group {
+	public fun <init> (Ltop/skyeyefast/hongkong/GroupType;I)V
+	public final fun component1 ()Ltop/skyeyefast/hongkong/GroupType;
+	public final fun component2 ()I
+	public final fun copy (Ltop/skyeyefast/hongkong/GroupType;I)Ltop/skyeyefast/hongkong/Group;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/Group;Ltop/skyeyefast/hongkong/GroupType;IILjava/lang/Object;)Ltop/skyeyefast/hongkong/Group;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getKind ()I
+	public final fun getTiles ()Ljava/util/List;
+	public final fun getType ()Ltop/skyeyefast/hongkong/GroupType;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/GroupType : java/lang/Enum {
+	public static final field CONCEALED_KONG Ltop/skyeyefast/hongkong/GroupType;
+	public static final field OPEN_KONG Ltop/skyeyefast/hongkong/GroupType;
+	public static final field SEQUENCE Ltop/skyeyefast/hongkong/GroupType;
+	public static final field TRIPLET Ltop/skyeyefast/hongkong/GroupType;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ltop/skyeyefast/hongkong/GroupType;
+	public static fun values ()[Ltop/skyeyefast/hongkong/GroupType;
+}
+
+public final class top/skyeyefast/hongkong/Hand {
+	public fun <init> (Ljava/util/List;)V
+	public fun <init> (Ljava/util/List;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getConcealed ()Ljava/util/List;
+	public final fun getMelds ()Ljava/util/List;
+	public final fun getSize ()I
+}
+
+public final class top/skyeyefast/hongkong/HandAnalysis {
+	public final fun getEffectiveTiles ()Ljava/util/List;
+	public final fun getRemaining ()I
+	public final fun getShanten ()I
+}
+
+public final class top/skyeyefast/hongkong/HongKongMahjong {
+	public static final field INSTANCE Ltop/skyeyefast/hongkong/HongKongMahjong;
+	public static final fun analyze (Ltop/skyeyefast/hongkong/Hand;)Ltop/skyeyefast/hongkong/HandAnalysis;
+	public static final fun analyze (Ltop/skyeyefast/hongkong/Hand;Ljava/util/List;)Ltop/skyeyefast/hongkong/HandAnalysis;
+	public static synthetic fun analyze$default (Ltop/skyeyefast/hongkong/Hand;Ljava/util/List;ILjava/lang/Object;)Ltop/skyeyefast/hongkong/HandAnalysis;
+	public static final fun discards (Ltop/skyeyefast/hongkong/Hand;)Ljava/util/List;
+	public static final fun discards (Ltop/skyeyefast/hongkong/Hand;Ljava/util/List;)Ljava/util/List;
+	public static synthetic fun discards$default (Ltop/skyeyefast/hongkong/Hand;Ljava/util/List;ILjava/lang/Object;)Ljava/util/List;
+	public static final fun shanten (Ltop/skyeyefast/hongkong/Hand;)I
+	public static final fun waitingTiles (Ltop/skyeyefast/hongkong/Hand;)Ljava/util/Set;
+	public static final fun winningShapes (Ltop/skyeyefast/hongkong/Hand;)Ljava/util/List;
+}
+
+public final class top/skyeyefast/hongkong/HongKongScore {
+	public final fun getAwards ()Ljava/util/List;
+	public final fun getFaan ()I
+	public final fun getMeetsMinimum ()Z
+	public final fun getRawFaan ()I
+	public final fun getShape ()Ltop/skyeyefast/hongkong/WinningShape;
+	public final fun getWinningGroupIndex ()Ljava/lang/Integer;
+}
+
+public final class top/skyeyefast/hongkong/HongKongScoring {
+	public static final field INSTANCE Ltop/skyeyefast/hongkong/HongKongScoring;
+	public static final fun score (Ltop/skyeyefast/hongkong/Hand;ILtop/skyeyefast/hongkong/WinContext;)Ltop/skyeyefast/hongkong/HongKongScore;
+	public static final fun score (Ltop/skyeyefast/hongkong/Hand;ILtop/skyeyefast/hongkong/WinContext;Ljava/util/Set;)Ltop/skyeyefast/hongkong/HongKongScore;
+	public static synthetic fun score$default (Ltop/skyeyefast/hongkong/Hand;ILtop/skyeyefast/hongkong/WinContext;Ljava/util/Set;ILjava/lang/Object;)Ltop/skyeyefast/hongkong/HongKongScore;
+	public static final fun scoreAmounts (I)Ltop/skyeyefast/hongkong/ScoreAmounts;
+	public static final fun scoreFlowerWin (Ljava/util/Set;Ltop/skyeyefast/hongkong/WinContext;)Ltop/skyeyefast/hongkong/HongKongScore;
+}
+
+public final class top/skyeyefast/hongkong/KongReplacement {
+	public fun <init> ()V
+	public fun <init> (I)V
+	public synthetic fun <init> (IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun afterFlower ()Ltop/skyeyefast/hongkong/KongReplacement;
+	public final fun afterKong ()Ltop/skyeyefast/hongkong/KongReplacement;
+	public final fun component1 ()I
+	public final fun copy (I)Ltop/skyeyefast/hongkong/KongReplacement;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/KongReplacement;IILjava/lang/Object;)Ltop/skyeyefast/hongkong/KongReplacement;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getConsecutiveKongs ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/OpeningWin : java/lang/Enum {
+	public static final field EAST_FIRST_DISCARD Ltop/skyeyefast/hongkong/OpeningWin;
+	public static final field INITIAL_EAST_HAND Ltop/skyeyefast/hongkong/OpeningWin;
+	public static final field NONE Ltop/skyeyefast/hongkong/OpeningWin;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ltop/skyeyefast/hongkong/OpeningWin;
+	public static fun values ()[Ltop/skyeyefast/hongkong/OpeningWin;
+}
+
+public final class top/skyeyefast/hongkong/PatternAward {
+	public fun <init> (Ljava/lang/String;I)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()I
+	public final fun copy (Ljava/lang/String;I)Ltop/skyeyefast/hongkong/PatternAward;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/PatternAward;Ljava/lang/String;IILjava/lang/Object;)Ltop/skyeyefast/hongkong/PatternAward;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFaan ()I
+	public final fun getId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/ScoreAmounts {
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Ltop/skyeyefast/hongkong/ScoreAmounts;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/ScoreAmounts;IIILjava/lang/Object;)Ltop/skyeyefast/hongkong/ScoreAmounts;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDiscard ()I
+	public final fun getSelfDrawEach ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/WinContext {
+	public fun <init> (Ltop/skyeyefast/hongkong/WinMethod;IIZ)V
+	public fun <init> (Ltop/skyeyefast/hongkong/WinMethod;IIZZ)V
+	public fun <init> (Ltop/skyeyefast/hongkong/WinMethod;IIZZLtop/skyeyefast/hongkong/KongReplacement;)V
+	public fun <init> (Ltop/skyeyefast/hongkong/WinMethod;IIZZLtop/skyeyefast/hongkong/KongReplacement;Ltop/skyeyefast/hongkong/OpeningWin;)V
+	public fun <init> (Ltop/skyeyefast/hongkong/WinMethod;IIZZLtop/skyeyefast/hongkong/KongReplacement;Ltop/skyeyefast/hongkong/OpeningWin;Z)V
+	public synthetic fun <init> (Ltop/skyeyefast/hongkong/WinMethod;IIZZLtop/skyeyefast/hongkong/KongReplacement;Ltop/skyeyefast/hongkong/OpeningWin;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ltop/skyeyefast/hongkong/WinMethod;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()Z
+	public final fun component5 ()Z
+	public final fun component6 ()Ltop/skyeyefast/hongkong/KongReplacement;
+	public final fun component7 ()Ltop/skyeyefast/hongkong/OpeningWin;
+	public final fun component8 ()Z
+	public final fun copy (Ltop/skyeyefast/hongkong/WinMethod;IIZZLtop/skyeyefast/hongkong/KongReplacement;Ltop/skyeyefast/hongkong/OpeningWin;Z)Ltop/skyeyefast/hongkong/WinContext;
+	public static synthetic fun copy$default (Ltop/skyeyefast/hongkong/WinContext;Ltop/skyeyefast/hongkong/WinMethod;IIZZLtop/skyeyefast/hongkong/KongReplacement;Ltop/skyeyefast/hongkong/OpeningWin;ZILjava/lang/Object;)Ltop/skyeyefast/hongkong/WinContext;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEastDeclaredConcealedKong ()Z
+	public final fun getFlowerRule ()Z
+	public final fun getKongReplacement ()Ltop/skyeyefast/hongkong/KongReplacement;
+	public final fun getLastTileOfWall ()Z
+	public final fun getMethod ()Ltop/skyeyefast/hongkong/WinMethod;
+	public final fun getOpening ()Ltop/skyeyefast/hongkong/OpeningWin;
+	public final fun getPrevailingWind ()I
+	public final fun getSeatWind ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class top/skyeyefast/hongkong/WinMethod : java/lang/Enum {
+	public static final field DISCARD Ltop/skyeyefast/hongkong/WinMethod;
+	public static final field ROB_ADDED_KONG Ltop/skyeyefast/hongkong/WinMethod;
+	public static final field ROB_CONCEALED_KONG Ltop/skyeyefast/hongkong/WinMethod;
+	public static final field SELF_DRAW Ltop/skyeyefast/hongkong/WinMethod;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ltop/skyeyefast/hongkong/WinMethod;
+	public static fun values ()[Ltop/skyeyefast/hongkong/WinMethod;
+}
+
+public abstract interface class top/skyeyefast/hongkong/WinningShape {
+}
+
+public final class top/skyeyefast/hongkong/WinningShape$Regular : top/skyeyefast/hongkong/WinningShape {
+	public final fun getGroups ()Ljava/util/List;
+	public final fun getPair ()I
+}
+
+public final class top/skyeyefast/hongkong/WinningShape$ThirteenOrphans : top/skyeyefast/hongkong/WinningShape {
+	public final fun getPair ()I
+}
+
